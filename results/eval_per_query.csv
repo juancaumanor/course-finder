@@ -1,0 +1,81 @@
+method,qid,query,P@10,NDCG@10,MRR
+bm25,q01,virtual reality for surgery,0.3000,0.7076,1.0000
+bm25,q02,3D graphics and AR,0.4000,0.2939,0.5000
+bm25,q03,machine learning for healthcare,0.4000,0.8332,1.0000
+bm25,q04,how the brain processes language,0.8000,0.8307,1.0000
+bm25,q05,making video games,1.0000,0.9825,1.0000
+bm25,q06,climate change and public policy,0.6000,0.6869,1.0000
+bm25,q07,starting my own business,0.4000,0.2471,0.5000
+bm25,q08,ethics of artificial intelligence,0.2000,0.5404,1.0000
+bm25,q09,designing apps that people enjoy using,0.3000,0.3110,1.0000
+bm25,q10,data visualization,0.9000,0.9083,1.0000
+bm25,q11,robots that sense and move in the world,0.7000,0.7227,1.0000
+bm25,q12,personal finance and investing,0.8000,0.8800,1.0000
+bm25,q13,food security in developing countries,0.6000,0.5520,1.0000
+bm25,q14,making music with computers,0.5000,0.5042,1.0000
+bm25,q15,cybersecurity and hacking,0.3000,0.3274,1.0000
+bm25,q16,mental health and stress,0.7000,0.7703,1.0000
+bm25,q17,renewable energy and solar power,0.9000,0.8916,1.0000
+bm25,q18,sports injuries and rehabilitation,0.8000,0.9967,1.0000
+bm25,q19,learning to speak Mandarin Chinese,0.8000,0.7018,1.0000
+bm25,q20,social media and misinformation,0.3000,0.6828,1.0000
+rm3,q01,virtual reality for surgery,0.3000,0.7076,1.0000
+rm3,q02,3D graphics and AR,0.4000,0.4716,1.0000
+rm3,q03,machine learning for healthcare,0.3000,0.2593,1.0000
+rm3,q04,how the brain processes language,1.0000,0.8833,1.0000
+rm3,q05,making video games,1.0000,0.9750,1.0000
+rm3,q06,climate change and public policy,0.7000,0.7310,1.0000
+rm3,q07,starting my own business,0.8000,0.5311,1.0000
+rm3,q08,ethics of artificial intelligence,0.1000,0.4831,1.0000
+rm3,q09,designing apps that people enjoy using,0.2000,0.2961,1.0000
+rm3,q10,data visualization,0.9000,0.9151,1.0000
+rm3,q11,robots that sense and move in the world,0.8000,0.8461,1.0000
+rm3,q12,personal finance and investing,0.8000,0.9351,1.0000
+rm3,q13,food security in developing countries,0.7000,0.7716,1.0000
+rm3,q14,making music with computers,0.6000,0.6254,1.0000
+rm3,q15,cybersecurity and hacking,0.5000,0.5249,1.0000
+rm3,q16,mental health and stress,0.7000,0.7688,1.0000
+rm3,q17,renewable energy and solar power,0.8000,0.8138,1.0000
+rm3,q18,sports injuries and rehabilitation,0.8000,1.0000,1.0000
+rm3,q19,learning to speak Mandarin Chinese,1.0000,0.8268,1.0000
+rm3,q20,social media and misinformation,0.3000,0.6518,1.0000
+dense,q01,virtual reality for surgery,0.3000,0.7094,1.0000
+dense,q02,3D graphics and AR,0.7000,0.6400,1.0000
+dense,q03,machine learning for healthcare,0.4000,0.4288,0.2500
+dense,q04,how the brain processes language,0.8000,0.7775,1.0000
+dense,q05,making video games,0.6000,0.4300,0.5000
+dense,q06,climate change and public policy,0.6000,0.7214,1.0000
+dense,q07,starting my own business,1.0000,0.9592,1.0000
+dense,q08,ethics of artificial intelligence,0.4000,0.7728,1.0000
+dense,q09,designing apps that people enjoy using,0.6000,0.6556,0.5000
+dense,q10,data visualization,0.8000,0.8794,1.0000
+dense,q11,robots that sense and move in the world,0.9000,0.7840,1.0000
+dense,q12,personal finance and investing,0.7000,0.6102,0.5000
+dense,q13,food security in developing countries,0.7000,0.5995,1.0000
+dense,q14,making music with computers,0.6000,0.6079,0.5000
+dense,q15,cybersecurity and hacking,0.9000,0.8540,1.0000
+dense,q16,mental health and stress,0.9000,0.8859,1.0000
+dense,q17,renewable energy and solar power,1.0000,0.9186,1.0000
+dense,q18,sports injuries and rehabilitation,0.6000,0.9341,1.0000
+dense,q19,learning to speak Mandarin Chinese,0.6000,0.7329,1.0000
+dense,q20,social media and misinformation,0.4000,0.6701,1.0000
+hybrid,q01,virtual reality for surgery,0.3000,0.7076,1.0000
+hybrid,q02,3D graphics and AR,0.7000,0.7273,1.0000
+hybrid,q03,machine learning for healthcare,0.5000,0.8081,1.0000
+hybrid,q04,how the brain processes language,0.8000,0.7385,1.0000
+hybrid,q05,making video games,0.9000,0.8287,1.0000
+hybrid,q06,climate change and public policy,0.7000,0.7069,0.5000
+hybrid,q07,starting my own business,0.7000,0.5139,1.0000
+hybrid,q08,ethics of artificial intelligence,0.3000,0.5889,1.0000
+hybrid,q09,designing apps that people enjoy using,0.5000,0.5397,1.0000
+hybrid,q10,data visualization,0.7000,0.8149,1.0000
+hybrid,q11,robots that sense and move in the world,0.8000,0.7554,1.0000
+hybrid,q12,personal finance and investing,0.6000,0.7966,1.0000
+hybrid,q13,food security in developing countries,0.5000,0.4744,1.0000
+hybrid,q14,making music with computers,0.7000,0.6986,1.0000
+hybrid,q15,cybersecurity and hacking,0.8000,0.7487,1.0000
+hybrid,q16,mental health and stress,0.8000,0.8177,1.0000
+hybrid,q17,renewable energy and solar power,0.9000,0.8408,1.0000
+hybrid,q18,sports injuries and rehabilitation,0.7000,0.9680,1.0000
+hybrid,q19,learning to speak Mandarin Chinese,0.8000,0.8453,1.0000
+hybrid,q20,social media and misinformation,0.4000,0.6749,1.0000
