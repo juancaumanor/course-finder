@@ -1,0 +1,3 @@
+# Needed only for the Embeddings and Hybrid methods.
+# BM25 and BM25 + RM3 run on the Python standard library alone.
+model2vec>=0.3
