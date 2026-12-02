@@ -4,6 +4,8 @@ Type what you want to learn in plain language, for example *"virtual reality for
 
 CS 410 Text Information Systems, Fall 2026 course project · Juanca Umana (juancau2), solo.
 
+**Tutorial video:** https://mediaspace.illinois.edu/media/t/1_tp68urab
+
 The UIUC Course Explorer matches the exact words you type, and related topics are spread across departments under different wording: entrepreneurship courses don't say "starting a business", and UX courses don't say "apps people enjoy". Course Finder searches all **9,389 Fall 2026 courses (195 subjects)** at once with four retrieval methods and lets you compare them:
 
 | Method | Idea |
