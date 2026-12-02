@@ -1,0 +1,5 @@
+method,name,P@10,NDCG@10,MRR,unjudged_in_top10
+bm25,BM25,0.5850,0.6685,0.9500,0
+rm3,BM25 + RM3,0.6350,0.7009,1.0000,0
+dense,Embeddings,0.6750,0.7286,0.8625,0
+hybrid,Hybrid (BM25 + embeddings),0.6550,0.7297,0.9750,0
